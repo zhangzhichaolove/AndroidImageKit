@@ -1,3 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AndroidImageKit</string>
+    <string name="app_name">ImageKit 示例</string>
+    <string name="image_preview">图片预览</string>
+    <string name="pick_image">选择图片</string>
+    <string name="reset">重置</string>
+    <string name="basic_operations">基础操作</string>
+    <string name="grayscale">灰度</string>
+    <string name="compress">压缩</string>
+    <string name="filters">滤镜效果</string>
+    <string name="blur">模糊</string>
+    <string name="sharpen">锐化</string>
+    <string name="sepia">复古</string>
+    <string name="adjustments">调整</string>
+    <string name="brightness_up">亮度 +</string>
+    <string name="brightness_down">亮度 -</string>
+    <string name="contrast_up">对比度 +</string>
+    <string name="contrast_down">对比度 -</string>
+    <string name="crop">裁剪</string>
+    <string name="crop_center">中心裁剪 (50%)</string>
+    <string name="xml_demo">XML 示例</string>
+    <string name="compose_demo">Compose 示例</string>
+    <string name="select_demo_mode">选择演示模式</string>
+    <string name="compression_preview">压缩预览</string>
+    <string name="original">原图</string>
+    <string name="compressed">压缩后</string>
+    <string name="original_size">原图大小: %s</string>
+    <string name="compressed_size">压缩后: %s</string>
+    <string name="quality">质量: %d%%</string>
+    <string name="apply">应用</string>
+    <string name="cancel">取消</string>
+    <string name="save_to_gallery">保存到相册</string>
+    <string name="save_success">已保存到相册</string>
+    <string name="save_failed">保存失败</string>
 </resources>
